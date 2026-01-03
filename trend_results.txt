@@ -1,0 +1,53 @@
+--- RISING TRENDS REPORT ---
+
+Checking Industry: Artificial Intelligence
+                                                     query  value
+0                                            generative ai   6100
+1          what is artificial intelligence in simple words   4950
+2                       generative artificial intelligence   3950
+3                   10 benefits of artificial intelligence   1450
+4                    artificial intelligence art generator   1350
+5  mohamed bin zayed university of artificial intelligence    850
+6                                                   openai    550
+7            what is artificial intelligence with examples    500
+8                             artificial intelligence chat    350
+9                     artificial intelligence in education    250
+
+Checking Industry: SaaS
+                                     query  value
+0                   saas bahu aur flamingo  26300
+1  kyunki saas bhi kabhi bahu thi season 2   3300
+2                        kyunki saas bhi 2   1550
+3                           saas platforms    600
+4                             seo for saas    600
+5                         b2b saas meaning    600
+6                                    figma    600
+7                          saas seo agency    550
+8                     saas company meaning    500
+9                     what is saas company    400
+
+Checking Industry: Automation
+                                        query  value
+0        marketing automation bizleads summit  15100
+1                        ai automation agency  15000
+2                       playwright automation   5200
+3                      matter home automation   4950
+4  super affiliate bizleads automation summit   3350
+5                 ansible automation platform   2850
+6                               ai automation   1400
+7                  what is youtube automation   1100
+8              marketing automation platforms    400
+9                  marketing automation tools    350
+
+Checking Industry: Remote Work
+                                  query  value
+0            what is hybrid remote work   2950
+1     work from home jobs no experience   1300
+2             remote jobs no experience   1200
+3                       teleperformance    600
+4          customer service remote jobs    450
+5  work from home customer service jobs    450
+6                 customer service jobs    450
+7                            concentrix    450
+8                   remote jobs near me    250
+9                        part time jobs    250
